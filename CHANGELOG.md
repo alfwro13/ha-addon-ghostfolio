@@ -1,3 +1,43 @@
+# 3.102.0
+
+## Ghostfolio 3.102.0 Release Notes
+
+### Added
+
+- Added a _Manage Asset Profile_ button for administrators to the benchmark detail dialog
+- Added a _Manage Currencies_ option for administrators to the base currency selector in the user settings of the user account page
+- Added the token endpoint of OAuth 2.1 to the server of the Model Context Protocol (MCP) (experimental)
+
+### Changed
+
+- Extended the coupon system to support the duration extension of the current subscription offer
+- Pinned the _Node.js_ version in `.nvmrc` and reused it in the _Build code_ _GitHub Action_
+- Improved the language localization for German (`de`)
+- Improved the language localization for Spanish (`es`)
+- Upgraded `@ionic/angular` from version `8.8.12` to `8.8.19`
+- Upgraded `ionicons` from version `8.0.13` to `8.1.0`
+
+### Fixed
+
+- Fixed the date shift of the market data in the portfolio calculation in time zones behind UTC
+- Fixed the date shift of the historical market data in the asset profile dialog and the holding detail dialog for users in a time zone behind UTC
+- Fixed the dates of manually entered historical market data in time zones other than UTC
+- Fixed the missing labels of the docker image
+
+### Special Thanks
+
+- @CoderVJain
+- @dtslvr
+- @jfjauvin
+- @KenTandrian
+- @Manavagg2003
+- @piggei
+
+---
+*This release was automatically generated based on the official Ghostfolio update.*
+
+---
+
 # 3.101.0
 
 ## Ghostfolio 3.101.0 Release Notes
