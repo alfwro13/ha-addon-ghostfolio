@@ -10,7 +10,6 @@ Break down your asset allocation, know your net worth and make solid, data-drive
 This app allows you to run [Ghostfolio][ghostfolio] on your Home Assistant server based on the the official Ghostfolio [docker image][docker].
 
 ![Ghostfolio Version][ghostfolio-version]
-![Supported Architectures][archs]
 
 | Light Mode                 | Dark Mode                |
 | -------------------------- | ------------------------ |
