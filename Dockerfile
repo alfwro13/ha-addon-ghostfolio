@@ -1,4 +1,4 @@
-ARG ghostfolio_version="3.103.0"
+ARG ghostfolio_version="3.104.0"
 ARG BUILD_FROM="ghostfolio/ghostfolio:${ghostfolio_version}"
 FROM $BUILD_FROM
 
