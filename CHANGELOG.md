@@ -1,3 +1,39 @@
+# 3.110.1
+
+## Ghostfolio 3.110.1 Release Notes
+
+### Added
+
+- Added a confirmation dialog to the close holding button of the holding detail dialog
+
+### Changed
+
+- Improved the style of the action buttons in the benchmark detail dialog on mobile
+- Improved the style of the action buttons in the holding detail dialog on mobile
+- Improved the get quotes functionality of the _Financial Modeling Prep_ service by setting the market state based on the timestamp of the quote
+- Improved the language localization for German (`de`)
+- Upgraded `papaparse` from version `5.7.0` to `5.7.2`
+
+### Fixed
+
+- Fixed the visibility of the close holding button in the holding detail dialog
+- Fixed the parsing of text columns and dates with a time zone in the import of activities from CSV files
+- Fixed the value of the accounts if the exchange rate is missing
+- Fixed the buying power in the portfolio summary if the exchange rate is missing
+- Fixed the allocations on the public page if the exchange rate is missing
+- Fixed the status of the Ghostfolio data provider if the subscription has expired
+
+### Special Thanks
+
+- @divitperiwal
+- @dtslvr
+- @KenTandrian
+
+---
+*This release was automatically generated based on the official Ghostfolio update.*
+
+---
+
 # 3.109.0
 
 ## Ghostfolio 3.109.0 Release Notes
